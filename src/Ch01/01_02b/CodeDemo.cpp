@@ -7,6 +7,6 @@
 int main(){
     std::cout << "Hi There" << std::endl; //character output, represents output window
 
-    std::cout << std::endl << std::endl;
+    std::cout << std::endl << std::endl << std::endl;
     return(0);
 }
